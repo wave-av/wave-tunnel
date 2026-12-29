@@ -24,7 +24,7 @@ best at:
 
 | rail | what moves | why this rail |
 |---|---|---|
-| Anchor (network-sdk) | the governed network surface | audit, egress health, one published API | <!-- # guard:allow product architecture prose (descriptive mention) -->
+| Anchor | the governed network surface | audit, egress health, one published API |
 | Mesh (mesh-coordinator) | devices on one flat network | WRT identity, NAT regardless, media devices |
 | Tunnel (wave-tunnel) | agents and ephemeral machines | token pipes, zero control plane, zero root | <!-- # guard:allow plain-English word, not a repo reference -->
 | Transports (SRT/NDI/OMT/Dante) | studio media | the native protocols, bound once |
